@@ -76,13 +76,13 @@
         }
       ],
       "id": "asplos",
-      "last_checked": "2026-12-25T15:22:16.974901+00:00",
+      "last_checked": "2026-12-26T14:35:31.793012+00:00",
       "last_success": "2026-05-25T11:46:05.152113+00:00",
       "name": "ASPLOS",
       "notes": "LLM extraction failed.",
       "resolved_url": "https://www.asplos-conference.org/",
       "seed_url": "https://www.asplos-conference.org/",
-      "stale_runs": 212,
+      "stale_runs": 213,
       "status": "error"
     },
     "isca": {
@@ -97,37 +97,37 @@
         }
       ],
       "id": "isca",
-      "last_checked": "2026-12-25T15:22:31.778031+00:00",
+      "last_checked": "2026-12-26T14:35:46.448465+00:00",
       "last_success": "2026-05-22T15:20:05.717243+00:00",
       "name": "ISCA",
       "notes": "LLM extraction failed.",
       "resolved_url": "https://www.iscaconf.org/",
       "seed_url": "https://www.iscaconf.org/",
-      "stale_runs": 216,
+      "stale_runs": 217,
       "status": "error"
     },
     "nsdi": {
       "deadlines": [],
       "id": "nsdi",
-      "last_checked": "2026-12-25T15:22:16.423896+00:00",
+      "last_checked": "2026-12-26T14:35:32.610295+00:00",
       "last_success": null,
       "name": "NSDI",
       "notes": "Failed to fetch.",
       "resolved_url": null,
       "seed_url": "https://www.usenix.org/conference/nsdi",
-      "stale_runs": 220,
+      "stale_runs": 221,
       "status": "error"
     },
     "osdi": {
       "deadlines": [],
       "id": "osdi",
-      "last_checked": "2026-12-25T15:22:32.253241+00:00",
+      "last_checked": "2026-12-26T14:35:48.741512+00:00",
       "last_success": null,
       "name": "OSDI",
       "notes": "Failed to fetch.",
       "resolved_url": null,
       "seed_url": "https://www.usenix.org/conference/osdi",
-      "stale_runs": 220,
+      "stale_runs": 221,
       "status": "error"
     },
     "sosp": {
@@ -161,16 +161,16 @@
         }
       ],
       "id": "sosp",
-      "last_checked": "2026-12-25T15:22:28.743315+00:00",
+      "last_checked": "2026-12-26T14:35:35.056188+00:00",
       "last_success": "2026-05-22T16:40:23.460888+00:00",
       "name": "SOSP",
       "notes": "LLM extraction failed.",
       "resolved_url": "https://sosp.org/",
       "seed_url": "https://sosp.org/",
-      "stale_runs": 215,
+      "stale_runs": 216,
       "status": "error"
     }
   },
-  "generated_at": "2026-12-25T15:23:01.636315+00:00",
+  "generated_at": "2026-12-26T14:36:16.479085+00:00",
   "model": "openai/gpt-oss-120b"
 }
